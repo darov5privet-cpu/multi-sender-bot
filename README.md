@@ -1,0 +1,2 @@
+# multi-sender-bot
+рассылка
