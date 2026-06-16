@@ -1,10 +1,9 @@
 services:
-  - type: cron
+  - type: web
     name: multi-sender-bot
     env: python
     buildCommand: "pip install -r requirements.txt"
     startCommand: "python bot.py"
-    schedule: "*/30 * * * *"
     envVars:
       - key: TELEGRAM_TOKEN
         sync: false
@@ -17,4 +16,6 @@ services:
       - key: MAX_TOKEN
         sync: false
       - key: MAX_CHANNEL_ID
+        sync: false
+      - key: ALLOWED_USERS
         sync: false
