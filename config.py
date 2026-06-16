@@ -16,7 +16,9 @@ class Config:
     MAX_TOKEN = os.getenv("MAX_TOKEN")
     MAX_CHANNEL_ID = os.getenv("MAX_CHANNEL_ID")
     
-    # Проверка обязательных переменных
+    # Дополнительно: список разрешенных пользователей (через запятую)
+    ALLOWED_USERS = os.getenv("ALLOWED_USERS", "")
+    
     @staticmethod
     def validate():
         required = [
